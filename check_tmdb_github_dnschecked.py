@@ -4,6 +4,7 @@ import random
 import time
 import os
 import sys
+import json  # 全量 IP JSON 输出
 import re  # 导入正则模块用于IP验证
 from datetime import datetime, timezone, timedelta
 from retry import retry
@@ -247,44 +248,56 @@ def ping_ip(ip, port=80):
         print(f"Ping {ip} 时发生错误: {str(e)}")
         return float('inf')
     
-def find_fastest_ip(ips):
-    """找出延迟最低的IP地址"""
-    if not ips:
-        return None
-    
-    fastest_ip = None
-    min_latency = float('inf')
-    ip_latencies = []  # 存储所有IP及其延迟
-    
+def measure_ips(ips):
+    """测量一组 IP 的 TCP 延迟，返回 [(ip, latency_ms), ...]，不可达为 inf。"""
+    result = []
     for ip in ips:
         ip = ip.strip()
         if not ip:
             continue
-            
         print(f"正在测试 IP: {ip}")
         latency = ping_ip(ip)
-        ip_latencies.append((ip, latency))
+        result.append((ip, latency))
         print(f"IP: {ip} 延迟: {latency}ms")
-        
-        if latency < min_latency:
-            min_latency = latency
-            fastest_ip = ip
-            
-        sleep(0.5) 
-    
+        sleep(0.5)
+    return result
+
+def find_fastest_ip(ips):
+    """找出延迟最低的IP地址"""
+    if not ips:
+        return None
+    ip_latencies = measure_ips(ips)
     print("\n所有IP延迟情况:")
     for ip, latency in ip_latencies:
         print(f"IP: {ip} - 延迟: {latency}ms")
-    
-    if fastest_ip:
-        print(f"\n最快的IP是: {fastest_ip}，延迟: {min_latency}ms")
-    
+    reachable = [(ip, latency) for ip, latency in ip_latencies if latency != float('inf')]
+    if not reachable:
+        return None
+    fastest_ip, min_latency = min(reachable, key=lambda x: x[1])
+    print(f"\n最快的IP是: {fastest_ip}，延迟: {min_latency}ms")
     return fastest_ip
+
+def latency_json(latency):
+    """延迟转 JSON 值：可达取一位小数的毫秒数，不可达记 null。"""
+    return round(latency, 1) if latency != float('inf') else None
+
+def write_ip_json(domains, update_time):
+    """把全部候选 IP（含延迟）写成 JSON，供客户端自行挑选最优 IP。"""
+    payload = {
+        "updated": update_time,
+        "note": "latency measured from GitHub Actions; verify in your own network",
+        "domains": domains,
+    }
+    path = os.path.join(os.path.dirname(__file__), "Tmdb_ip_all.json")
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+    print(f"\n~全量 IP JSON 已写入 {path}~")
 
 def main():
     print("开始检测TMDB相关域名的最快IP...")
 
-    ipv4_ips, ipv6_ips, ipv4_results, ipv6_results = [], [], [], []
+    ipv4_results, ipv6_results = [], []
+    ip_domains = {}  # 全量候选 IP 数据结构
 
     for domain in DOMAINS:
         print(f"\n正在处理域名: {domain}")       
@@ -294,26 +307,31 @@ def main():
         if not ipv4_ips and not ipv6_ips:
             print(f"无法获取 {domain} 的IP列表，跳过该域名")
             continue
+
+        entry = {"A": [], "AAAA": []}
         
-        # 处理 IPv4 地址
+        # 处理 IPv4 地址：一次测速，同时供 hosts（最快）与 JSON（全量）使用
         if ipv4_ips:
-            fastest_ipv4 = find_fastest_ip(ipv4_ips)
-            if fastest_ipv4:
-                ipv4_results.append([fastest_ipv4, domain])
-                print(f"域名 {domain} 的最快IPv4是: {fastest_ipv4}")
-            else:
-                ipv4_results.append([ipv4_ips[0], domain])
+            measured = measure_ips(ipv4_ips)
+            reachable = [(ip, latency) for ip, latency in measured if latency != float('inf')]
+            fastest_ipv4 = min(reachable, key=lambda x: x[1])[0] if reachable else ipv4_ips[0]
+            chosen = fastest_ipv4 if reachable else None
+            ipv4_results.append([fastest_ipv4, domain])
+            print(f"域名 {domain} 的最快IPv4是: {fastest_ipv4}")
+            for ip, latency in measured:
+                entry["A"].append({"ip": ip, "latency": latency_json(latency), "fastest": (ip == fastest_ipv4 and bool(reachable))})
         
         # 处理 IPv6 地址
         if ipv6_ips:
-            fastest_ipv6 = find_fastest_ip(ipv6_ips)
-            if fastest_ipv6:
-                ipv6_results.append([fastest_ipv6, domain])
-                print(f"域名 {domain} 的最快IPv6是: {fastest_ipv6}")
-            else:
-                # 兜底：可能存在无法正确获取 fastest_ipv6 的情况，则将第一个IP赋值
-                ipv6_results.append([ipv6_ips[0], domain])
-        
+            measured = measure_ips(ipv6_ips)
+            reachable = [(ip, latency) for ip, latency in measured if latency != float('inf')]
+            fastest_ipv6 = min(reachable, key=lambda x: x[1])[0] if reachable else ipv6_ips[0]
+            ipv6_results.append([fastest_ipv6, domain])
+            print(f"域名 {domain} 的最快IPv6是: {fastest_ipv6}")
+            for ip, latency in measured:
+                entry["AAAA"].append({"ip": ip, "latency": latency_json(latency), "fastest": (ip == fastest_ipv6 and bool(reachable))})
+
+        ip_domains[domain] = entry
         sleep(1)  # 避免请求过于频繁
     
     # 保存结果到文件
@@ -328,6 +346,7 @@ def main():
     ipv6_hosts_content = Tmdb_Host_TEMPLATE.format(content="\n".join(f"{ip:<50} {domain}" for ip, domain in ipv6_results), update_time=update_time) if ipv6_results else ""
 
     write_file(ipv4_hosts_content, ipv6_hosts_content, update_time)
+    write_ip_json(ip_domains, update_time)
 
 
 if __name__ == "__main__":

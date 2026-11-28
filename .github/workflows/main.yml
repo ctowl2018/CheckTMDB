@@ -35,7 +35,7 @@ jobs:
       run: |
          git config --global user.name 'GitHub Action'
          git config --global user.email 'action@github.com'
-         git add README.md Tmdb_host_ipv4 Tmdb_host_ipv6
+         git add README.md Tmdb_host_ipv4 Tmdb_host_ipv6 Tmdb_ip_all.json
          git commit -m "Update TMDB IP [action]" || echo "No changes to commit"
       continue-on-error: true
 
@@ -49,13 +49,14 @@ jobs:
     - name: 准备 Pages 发布目录
       run: |
         mkdir -p .pages-deploy
-        cp Tmdb_host_ipv4 Tmdb_host_ipv6 .pages-deploy/
+        cp Tmdb_host_ipv4 Tmdb_host_ipv6 Tmdb_ip_all.json .pages-deploy/
         cat > .pages-deploy/index.html <<'EOF'
         <!doctype html><meta charset="utf-8"><title>TMDB hosts</title>
         <h1>TMDB hosts</h1>
         <ul>
           <li><a href="Tmdb_host_ipv4">Tmdb_host_ipv4</a></li>
           <li><a href="Tmdb_host_ipv6">Tmdb_host_ipv6</a></li>
+          <li><a href="Tmdb_ip_all.json">Tmdb_ip_all.json (all candidate IPs)</a></li>
         </ul>
         EOF
 

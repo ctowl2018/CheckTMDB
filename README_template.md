@@ -14,8 +14,11 @@
 
 - TMDB IPv4 hosts（国内加速）：`https://tmdb-hosts.pages.dev/Tmdb_host_ipv4` ，[链接](https://tmdb-hosts.pages.dev/Tmdb_host_ipv4)
 - TMDB IPv6 hosts（国内加速）：`https://tmdb-hosts.pages.dev/Tmdb_host_ipv6` ，[链接](https://tmdb-hosts.pages.dev/Tmdb_host_ipv6)
+- 全部候选 IP（JSON，含 A/AAAA 各 IP 与延迟）：`https://tmdb-hosts.pages.dev/Tmdb_ip_all.json` ，[链接](https://tmdb-hosts.pages.dev/Tmdb_ip_all.json)
 
 > GitHub 源文件备用地址：`https://raw.githubusercontent.com/ctowl2018/CheckTMDB/main/Tmdb_host_ipv4` 与 `.../Tmdb_host_ipv6`。
+>
+> JSON 供需要自行选择 IP 的场景使用。其中 `latency` 是 GitHub Actions 主机测得的 TCP 延迟（毫秒，不可达为 null），仅供参考，请以自己网络实测为准；`fastest` 标记的是本次 hosts 文件采用的最优 IP。
 
 ## 二、使用方法
 
