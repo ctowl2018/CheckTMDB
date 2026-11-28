@@ -12,8 +12,10 @@
 
 ## 文件地址
 
-- TMDB IPv4 hosts：`https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv4` ，[链接](https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv4)
-- TMDB IPv6 hosts：`https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv6` ，[链接](https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv6)
+- TMDB IPv4 hosts（国内加速）：`https://tmdb-hosts.pages.dev/Tmdb_host_ipv4` ，[链接](https://tmdb-hosts.pages.dev/Tmdb_host_ipv4)
+- TMDB IPv6 hosts（国内加速）：`https://tmdb-hosts.pages.dev/Tmdb_host_ipv6` ，[链接](https://tmdb-hosts.pages.dev/Tmdb_host_ipv6)
+
+> GitHub 源文件备用地址：`https://raw.githubusercontent.com/ctowl2018/CheckTMDB/main/Tmdb_host_ipv4` 与 `.../Tmdb_host_ipv6`。
 
 ## 二、使用方法
 
@@ -52,9 +54,9 @@
 104.20.14.80                api.trakt.tv
 104.20.13.80                trakt.tv
 # Update time: 2026-11-28T23:35:32+08:00
-# IPv4 Update url: https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv4
-# IPv6 Update url: https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv6
-# Star me: https://github.com/cnwikee/CheckTMDB
+# IPv4 Update url: https://tmdb-hosts.pages.dev/Tmdb_host_ipv4
+# IPv6 Update url: https://tmdb-hosts.pages.dev/Tmdb_host_ipv6
+# Star me: https://github.com/ctowl2018/CheckTMDB
 # Tmdb Hosts End
 
 ```
@@ -82,9 +84,9 @@
 2606:4700:10::6814:e50                             api.trakt.tv
 2606:4700:10::6814:e50                             trakt.tv
 # Update time: 2026-11-28T23:35:32+08:00
-# IPv4 Update url: https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv4
-# IPv6 Update url: https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv6
-# Star me: https://github.com/cnwikee/CheckTMDB
+# IPv4 Update url: https://tmdb-hosts.pages.dev/Tmdb_host_ipv4
+# IPv6 Update url: https://tmdb-hosts.pages.dev/Tmdb_host_ipv6
+# Star me: https://github.com/ctowl2018/CheckTMDB
 # Tmdb Hosts End
 
 ```
@@ -135,8 +137,8 @@ GitHub 发行版：https://github.com/oldj/SwitchHosts/releases/latest
 - Hosts 类型：`远程`
 - Hosts 标题：任意
 - URL
-    - IPv4：`https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv4`
-    - IPv6：`https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv6`
+    - IPv4：`https://tmdb-hosts.pages.dev/Tmdb_host_ipv4`
+    - IPv6：`https://tmdb-hosts.pages.dev/Tmdb_host_ipv6`
 - 自动刷新：`1 小时`
 
 #### 2.2.3 启用 hosts
@@ -152,4 +154,4 @@ GitHub 发行版：https://github.com/oldj/SwitchHosts/releases/latest
 
 - [x] 自学薄弱编程基础，大部分代码基于AI辅助生成，此项目过程中，主要人为解决的是：通过 [dnschecker](https://dnschecker.org/) 提交时，通过计算出正确的udp参数，获取正确的csrftoken，携带正确的referer提交！
 - [x] README.md 及 部分代码 参考[GitHub520](https://github.com/521xueweihan/GitHub520)
-- [x] * 本项目仅在本机测试通过，如有问题欢迎提 [issues](https://github.com/cnwikee/CheckTMDB/issues/new)
+- [x] * 本项目仅在本机测试通过，如有问题欢迎提 [issues](https://github.com/ctowl2018/CheckTMDB/issues/new)

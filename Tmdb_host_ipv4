@@ -28,7 +28,7 @@
 104.20.14.80                api.trakt.tv
 104.20.13.80                trakt.tv
 # Update time: 2026-11-28T23:35:32+08:00
-# IPv4 Update url: https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv4
-# IPv6 Update url: https://raw.githubusercontent.com/cnwikee/CheckTMDB/refs/heads/main/Tmdb_host_ipv6
-# Star me: https://github.com/cnwikee/CheckTMDB
+# IPv4 Update url: https://tmdb-hosts.pages.dev/Tmdb_host_ipv4
+# IPv6 Update url: https://tmdb-hosts.pages.dev/Tmdb_host_ipv6
+# Star me: https://github.com/ctowl2018/CheckTMDB
 # Tmdb Hosts End
