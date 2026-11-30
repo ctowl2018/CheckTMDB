@@ -3,7 +3,7 @@ name: Check TMDB IP
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 10,14,18,22 * * *'  # 每天 10:00 和 22:00 执行
+    - cron: '0 2,6,10,14 * * *'  # GitHub Actions 用 UTC；对应北京时间 10:00 / 14:00 / 18:00 / 22:00
 
 permissions:
   contents: write  # 确保有写入权限
