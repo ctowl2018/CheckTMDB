@@ -1,68 +1,68 @@
 {
-  "updated": "2026-12-08T11:19:54+08:00",
+  "updated": "2026-12-09T01:31:22+08:00",
   "note": "latency measured from GitHub Actions; verify in your own network",
   "domains": {
     "tmdb.org": {
       "A": [
         {
-          "ip": "18.160.200.103",
-          "latency": 11.6,
+          "ip": "18.160.10.4",
+          "latency": 2.4,
           "fastest": true
         },
         {
-          "ip": "18.160.200.6",
-          "latency": 17.1,
+          "ip": "18.160.10.85",
+          "latency": 3.0,
           "fastest": false
         },
         {
-          "ip": "18.160.200.13",
-          "latency": 12.9,
+          "ip": "18.160.10.93",
+          "latency": 7.3,
           "fastest": false
         },
         {
-          "ip": "18.160.200.56",
-          "latency": 16.1,
+          "ip": "18.160.10.119",
+          "latency": 2.6,
           "fastest": false
         }
       ],
       "AAAA": [
         {
-          "ip": "2600:9000:2340:9a00:10:db24:6940:93a1",
+          "ip": "2600:9000:250a:4c00:10:db24:6940:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2340:f800:10:db24:6940:93a1",
+          "ip": "2600:9000:250a:1600:10:db24:6940:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2340:cc00:10:db24:6940:93a1",
+          "ip": "2600:9000:250a:e00:10:db24:6940:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2340:1000:10:db24:6940:93a1",
+          "ip": "2600:9000:250a:9800:10:db24:6940:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2340:f600:10:db24:6940:93a1",
+          "ip": "2600:9000:250a:d600:10:db24:6940:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2340:fe00:10:db24:6940:93a1",
+          "ip": "2600:9000:250a:1800:10:db24:6940:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2340:4000:10:db24:6940:93a1",
+          "ip": "2600:9000:250a:a200:10:db24:6940:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2340:9c00:10:db24:6940:93a1",
+          "ip": "2600:9000:250a:b400:10:db24:6940:93a1",
           "latency": null,
           "fastest": false
         }
@@ -71,64 +71,64 @@
     "api.tmdb.org": {
       "A": [
         {
-          "ip": "13.32.205.113",
-          "latency": 18.3,
+          "ip": "13.227.65.50",
+          "latency": 3.0,
           "fastest": false
         },
         {
-          "ip": "13.32.205.88",
-          "latency": 15.1,
+          "ip": "13.227.65.62",
+          "latency": 2.8,
           "fastest": false
         },
         {
-          "ip": "13.32.205.89",
-          "latency": 13.3,
+          "ip": "13.227.65.97",
+          "latency": 3.0,
+          "fastest": false
+        },
+        {
+          "ip": "13.227.65.16",
+          "latency": 2.3,
           "fastest": true
-        },
-        {
-          "ip": "13.32.205.37",
-          "latency": 14.0,
-          "fastest": false
         }
       ],
       "AAAA": [
         {
-          "ip": "2600:9000:2015:600:10:fb02:4000:93a1",
+          "ip": "2600:9000:2202:2000:10:fb02:4000:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2015:d600:10:fb02:4000:93a1",
+          "ip": "2600:9000:2202:4200:10:fb02:4000:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2015:fc00:10:fb02:4000:93a1",
+          "ip": "2600:9000:2202:da00:10:fb02:4000:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2015:aa00:10:fb02:4000:93a1",
+          "ip": "2600:9000:2202:9a00:10:fb02:4000:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2015:f400:10:fb02:4000:93a1",
+          "ip": "2600:9000:2202:7e00:10:fb02:4000:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2015:9600:10:fb02:4000:93a1",
+          "ip": "2600:9000:2202:4600:10:fb02:4000:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2015:4400:10:fb02:4000:93a1",
+          "ip": "2600:9000:2202:a400:10:fb02:4000:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2015:bc00:10:fb02:4000:93a1",
+          "ip": "2600:9000:2202:fc00:10:fb02:4000:93a1",
           "latency": null,
           "fastest": false
         }
@@ -137,64 +137,64 @@
     "files.tmdb.org": {
       "A": [
         {
-          "ip": "3.167.163.44",
-          "latency": 11.7,
+          "ip": "3.170.42.109",
+          "latency": 2.3,
           "fastest": true
         },
         {
-          "ip": "3.167.163.99",
-          "latency": 21.2,
+          "ip": "3.170.42.44",
+          "latency": 3.7,
           "fastest": false
         },
         {
-          "ip": "3.167.163.38",
-          "latency": 14.8,
+          "ip": "3.170.42.68",
+          "latency": 2.7,
           "fastest": false
         },
         {
-          "ip": "3.167.163.84",
-          "latency": 15.0,
+          "ip": "3.170.42.125",
+          "latency": 2.9,
           "fastest": false
         }
       ],
       "AAAA": [
         {
-          "ip": "2600:9000:27da:c000:5:da10:7440:93a1",
+          "ip": "2600:9000:2870:1800:5:da10:7440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:27da:600:5:da10:7440:93a1",
+          "ip": "2600:9000:2870:e000:5:da10:7440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:27da:9200:5:da10:7440:93a1",
+          "ip": "2600:9000:2870:7200:5:da10:7440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:27da:5c00:5:da10:7440:93a1",
+          "ip": "2600:9000:2870:f600:5:da10:7440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:27da:6400:5:da10:7440:93a1",
+          "ip": "2600:9000:2870:2800:5:da10:7440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:27da:f400:5:da10:7440:93a1",
+          "ip": "2600:9000:2870:7000:5:da10:7440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:27da:e600:5:da10:7440:93a1",
+          "ip": "2600:9000:2870:ac00:5:da10:7440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:27da:cc00:5:da10:7440:93a1",
+          "ip": "2600:9000:2870:400:5:da10:7440:93a1",
           "latency": null,
           "fastest": false
         }
@@ -203,64 +203,64 @@
     "themoviedb.org": {
       "A": [
         {
-          "ip": "108.159.227.37",
-          "latency": 14.0,
-          "fastest": false
-        },
-        {
-          "ip": "108.159.227.40",
-          "latency": 9.5,
+          "ip": "3.171.38.80",
+          "latency": 2.5,
           "fastest": true
         },
         {
-          "ip": "108.159.227.27",
-          "latency": 14.8,
+          "ip": "3.171.38.90",
+          "latency": 3.0,
           "fastest": false
         },
         {
-          "ip": "108.159.227.111",
-          "latency": 15.8,
+          "ip": "3.171.38.81",
+          "latency": 3.2,
+          "fastest": false
+        },
+        {
+          "ip": "3.171.38.13",
+          "latency": 5.8,
           "fastest": false
         }
       ],
       "AAAA": [
         {
-          "ip": "2600:9000:233d:8e00:e:5373:440:93a1",
+          "ip": "2600:9000:28a0:ce00:e:5373:440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:233d:7400:e:5373:440:93a1",
+          "ip": "2600:9000:28a0:c200:e:5373:440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:233d:3600:e:5373:440:93a1",
+          "ip": "2600:9000:28a0:1e00:e:5373:440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:233d:8400:e:5373:440:93a1",
+          "ip": "2600:9000:28a0:ea00:e:5373:440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:233d:800:e:5373:440:93a1",
+          "ip": "2600:9000:28a0:3000:e:5373:440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:233d:2a00:e:5373:440:93a1",
+          "ip": "2600:9000:28a0:2e00:e:5373:440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:233d:b200:e:5373:440:93a1",
+          "ip": "2600:9000:28a0:1000:e:5373:440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:233d:1800:e:5373:440:93a1",
+          "ip": "2600:9000:28a0:9000:e:5373:440:93a1",
           "latency": null,
           "fastest": false
         }
@@ -269,64 +269,64 @@
     "api.themoviedb.org": {
       "A": [
         {
-          "ip": "3.170.103.59",
-          "latency": 12.2,
+          "ip": "3.170.19.94",
+          "latency": 2.5,
           "fastest": false
         },
         {
-          "ip": "3.170.103.16",
-          "latency": 22.8,
+          "ip": "3.170.19.106",
+          "latency": 2.9,
           "fastest": false
         },
         {
-          "ip": "3.170.103.4",
-          "latency": 13.2,
-          "fastest": false
-        },
-        {
-          "ip": "3.170.103.81",
-          "latency": 9.4,
+          "ip": "3.170.19.104",
+          "latency": 2.4,
           "fastest": true
+        },
+        {
+          "ip": "3.170.19.97",
+          "latency": 2.7,
+          "fastest": false
         }
       ],
       "AAAA": [
         {
-          "ip": "2600:9000:287c:cc00:c:174a:c400:93a1",
+          "ip": "2600:9000:286d:e800:c:174a:c400:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:287c:a000:c:174a:c400:93a1",
+          "ip": "2600:9000:286d:8e00:c:174a:c400:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:287c:ec00:c:174a:c400:93a1",
+          "ip": "2600:9000:286d:e600:c:174a:c400:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:287c:4000:c:174a:c400:93a1",
+          "ip": "2600:9000:286d:c400:c:174a:c400:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:287c:8200:c:174a:c400:93a1",
+          "ip": "2600:9000:286d:1c00:c:174a:c400:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:287c:1400:c:174a:c400:93a1",
+          "ip": "2600:9000:286d:7000:c:174a:c400:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:287c:2800:c:174a:c400:93a1",
+          "ip": "2600:9000:286d:5000:c:174a:c400:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:287c:7e00:c:174a:c400:93a1",
+          "ip": "2600:9000:286d:e00:c:174a:c400:93a1",
           "latency": null,
           "fastest": false
         }
@@ -335,64 +335,64 @@
     "www.themoviedb.org": {
       "A": [
         {
-          "ip": "108.159.227.37",
-          "latency": 9.0,
+          "ip": "3.171.38.80",
+          "latency": 11.1,
+          "fastest": false
+        },
+        {
+          "ip": "3.171.38.90",
+          "latency": 2.7,
+          "fastest": false
+        },
+        {
+          "ip": "3.171.38.81",
+          "latency": 3.8,
+          "fastest": false
+        },
+        {
+          "ip": "3.171.38.13",
+          "latency": 2.3,
           "fastest": true
-        },
-        {
-          "ip": "108.159.227.40",
-          "latency": 12.4,
-          "fastest": false
-        },
-        {
-          "ip": "108.159.227.27",
-          "latency": 15.8,
-          "fastest": false
-        },
-        {
-          "ip": "108.159.227.111",
-          "latency": 11.7,
-          "fastest": false
         }
       ],
       "AAAA": [
         {
-          "ip": "2600:9000:233d:a800:e:5373:440:93a1",
+          "ip": "2600:9000:28a0:c200:e:5373:440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:233d:7a00:e:5373:440:93a1",
+          "ip": "2600:9000:28a0:bc00:e:5373:440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:233d:ba00:e:5373:440:93a1",
+          "ip": "2600:9000:28a0:7400:e:5373:440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:233d:7800:e:5373:440:93a1",
+          "ip": "2600:9000:28a0:6200:e:5373:440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:233d:ca00:e:5373:440:93a1",
+          "ip": "2600:9000:28a0:3400:e:5373:440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:233d:aa00:e:5373:440:93a1",
+          "ip": "2600:9000:28a0:4200:e:5373:440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:233d:1800:e:5373:440:93a1",
+          "ip": "2600:9000:28a0:b000:e:5373:440:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:233d:3400:e:5373:440:93a1",
+          "ip": "2600:9000:28a0:2a00:e:5373:440:93a1",
           "latency": null,
           "fastest": false
         }
@@ -401,64 +401,64 @@
     "auth.themoviedb.org": {
       "A": [
         {
-          "ip": "99.86.77.92",
-          "latency": 11.4,
+          "ip": "3.170.3.52",
+          "latency": 9.0,
+          "fastest": false
+        },
+        {
+          "ip": "3.170.3.32",
+          "latency": 7.1,
+          "fastest": false
+        },
+        {
+          "ip": "3.170.3.114",
+          "latency": 2.6,
+          "fastest": false
+        },
+        {
+          "ip": "3.170.3.12",
+          "latency": 2.5,
           "fastest": true
-        },
-        {
-          "ip": "99.86.77.65",
-          "latency": 22.6,
-          "fastest": false
-        },
-        {
-          "ip": "99.86.77.68",
-          "latency": 22.4,
-          "fastest": false
-        },
-        {
-          "ip": "99.86.77.114",
-          "latency": 14.2,
-          "fastest": false
         }
       ],
       "AAAA": [
         {
-          "ip": "2600:9000:2137:f800:16:e4a1:eb00:93a1",
+          "ip": "2600:9000:286a:5400:16:e4a1:eb00:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2137:da00:16:e4a1:eb00:93a1",
+          "ip": "2600:9000:286a:800:16:e4a1:eb00:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2137:200:16:e4a1:eb00:93a1",
+          "ip": "2600:9000:286a:9600:16:e4a1:eb00:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2137:e600:16:e4a1:eb00:93a1",
+          "ip": "2600:9000:286a:2600:16:e4a1:eb00:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2137:c800:16:e4a1:eb00:93a1",
+          "ip": "2600:9000:286a:3e00:16:e4a1:eb00:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2137:f400:16:e4a1:eb00:93a1",
+          "ip": "2600:9000:286a:a600:16:e4a1:eb00:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2137:b800:16:e4a1:eb00:93a1",
+          "ip": "2600:9000:286a:de00:16:e4a1:eb00:93a1",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:2137:7400:16:e4a1:eb00:93a1",
+          "ip": "2600:9000:286a:ac00:16:e4a1:eb00:93a1",
           "latency": null,
           "fastest": false
         }
@@ -467,8 +467,24 @@
     "image.tmdb.org": {
       "A": [
         {
-          "ip": "185.93.1.243",
-          "latency": 53.3,
+          "ip": "143.244.60.196",
+          "latency": 27.7,
+          "fastest": true
+        }
+      ],
+      "AAAA": [
+        {
+          "ip": "2400:52e0:1a00::871:1",
+          "latency": null,
+          "fastest": false
+        }
+      ]
+    },
+    "images.tmdb.org": {
+      "A": [
+        {
+          "ip": "169.150.236.107",
+          "latency": 21.9,
           "fastest": true
         }
       ],
@@ -480,37 +496,21 @@
         }
       ]
     },
-    "images.tmdb.org": {
-      "A": [
-        {
-          "ip": "185.93.1.249",
-          "latency": 44.9,
-          "fastest": true
-        }
-      ],
-      "AAAA": [
-        {
-          "ip": "2400:52e0:1a00::940:1",
-          "latency": null,
-          "fastest": false
-        }
-      ]
-    },
     "imdb.com": {
       "A": [
         {
-          "ip": "98.82.155.134",
-          "latency": 28.0,
-          "fastest": false
-        },
-        {
           "ip": "44.215.137.99",
-          "latency": 25.8,
+          "latency": 3.6,
           "fastest": true
         },
         {
           "ip": "98.82.158.179",
-          "latency": 40.1,
+          "latency": 4.6,
+          "fastest": false
+        },
+        {
+          "ip": "98.82.155.134",
+          "latency": 3.6,
           "fastest": false
         }
       ],
@@ -519,8 +519,8 @@
     "www.imdb.com": {
       "A": [
         {
-          "ip": "3.168.36.161",
-          "latency": 9.5,
+          "ip": "18.67.62.75",
+          "latency": 2.4,
           "fastest": true
         }
       ],
@@ -529,8 +529,8 @@
     "secure.imdb.com": {
       "A": [
         {
-          "ip": "3.168.36.161",
-          "latency": 22.8,
+          "ip": "18.67.62.75",
+          "latency": 2.0,
           "fastest": true
         }
       ],
@@ -539,8 +539,8 @@
     "s.media-imdb.com": {
       "A": [
         {
-          "ip": "3.168.36.161",
-          "latency": 19.6,
+          "ip": "18.67.62.75",
+          "latency": 2.2,
           "fastest": true
         }
       ],
@@ -550,7 +550,7 @@
       "A": [
         {
           "ip": "98.82.158.179",
-          "latency": 30.7,
+          "latency": 4.0,
           "fastest": true
         }
       ],
@@ -559,8 +559,8 @@
     "www.imdb.to": {
       "A": [
         {
-          "ip": "3.168.36.161",
-          "latency": 13.3,
+          "ip": "18.67.62.75",
+          "latency": 2.1,
           "fastest": true
         }
       ],
@@ -569,19 +569,19 @@
     "origin-www.imdb.com": {
       "A": [
         {
-          "ip": "98.82.155.134",
-          "latency": 31.7,
-          "fastest": true
-        },
-        {
           "ip": "44.215.137.99",
-          "latency": 39.4,
+          "latency": 3.5,
           "fastest": false
         },
         {
           "ip": "98.82.158.179",
-          "latency": 37.4,
+          "latency": 4.4,
           "fastest": false
+        },
+        {
+          "ip": "98.82.155.134",
+          "latency": 3.1,
+          "fastest": true
         }
       ],
       "AAAA": []
@@ -589,49 +589,39 @@
     "ia.media-imdb.com": {
       "A": [
         {
-          "ip": "54.230.84.223",
-          "latency": 16.7,
+          "ip": "151.101.1.16",
+          "latency": 2.5,
+          "fastest": false
+        },
+        {
+          "ip": "151.101.193.16",
+          "latency": 1.9,
           "fastest": true
+        },
+        {
+          "ip": "151.101.65.16",
+          "latency": 2.5,
+          "fastest": false
+        },
+        {
+          "ip": "151.101.129.16",
+          "latency": 2.6,
+          "fastest": false
         }
       ],
       "AAAA": [
         {
-          "ip": "2600:9000:287c:2400:1d:d7f6:39d6:dba1",
+          "ip": "2600:1408:20::172e:f09",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:287c:be00:1d:d7f6:39d6:dba1",
+          "ip": "2600:1408:20::172e:f21",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2600:9000:287c:ba00:1d:d7f6:39d6:dba1",
-          "latency": null,
-          "fastest": false
-        },
-        {
-          "ip": "2600:9000:287c:2e00:1d:d7f6:39d6:dba1",
-          "latency": null,
-          "fastest": false
-        },
-        {
-          "ip": "2600:9000:287c:da00:1d:d7f6:39d6:dba1",
-          "latency": null,
-          "fastest": false
-        },
-        {
-          "ip": "2600:9000:287c:cc00:1d:d7f6:39d6:dba1",
-          "latency": null,
-          "fastest": false
-        },
-        {
-          "ip": "2600:9000:287c:2200:1d:d7f6:39d6:dba1",
-          "latency": null,
-          "fastest": false
-        },
-        {
-          "ip": "2600:9000:287c:e200:1d:d7f6:39d6:dba1",
+          "ip": "2600:1408:20::172e:f20",
           "latency": null,
           "fastest": false
         }
@@ -640,8 +630,8 @@
     "thetvdb.com": {
       "A": [
         {
-          "ip": "3.162.172.98",
-          "latency": 16.1,
+          "ip": "3.171.75.86",
+          "latency": 2.1,
           "fastest": true
         }
       ],
@@ -650,8 +640,8 @@
     "api.thetvdb.com": {
       "A": [
         {
-          "ip": "3.167.162.86",
-          "latency": 13.3,
+          "ip": "3.170.35.80",
+          "latency": 2.2,
           "fastest": true
         }
       ],
@@ -660,34 +650,34 @@
     "f.media-amazon.com": {
       "A": [
         {
-          "ip": "151.101.129.16",
-          "latency": 26.4,
-          "fastest": false
-        },
-        {
           "ip": "151.101.1.16",
-          "latency": 15.2,
-          "fastest": false
-        },
-        {
-          "ip": "151.101.65.16",
-          "latency": 13.0,
+          "latency": 2.1,
           "fastest": false
         },
         {
           "ip": "151.101.193.16",
-          "latency": 12.3,
+          "latency": 2.0,
           "fastest": true
+        },
+        {
+          "ip": "151.101.65.16",
+          "latency": 2.3,
+          "fastest": false
+        },
+        {
+          "ip": "151.101.129.16",
+          "latency": 2.5,
+          "fastest": false
         }
       ],
       "AAAA": [
         {
-          "ip": "2a04:4e42:200::272",
+          "ip": "2a04:4e42:600::272",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2a04:4e42:600::272",
+          "ip": "2a04:4e42:200::272",
           "latency": null,
           "fastest": false
         },
@@ -706,23 +696,23 @@
     "imdb-video.media-imdb.com": {
       "A": [
         {
-          "ip": "52.85.40.75",
-          "latency": 16.7,
+          "ip": "13.249.30.110",
+          "latency": 4.3,
           "fastest": false
         },
         {
-          "ip": "52.85.40.46",
-          "latency": 12.2,
-          "fastest": false
-        },
-        {
-          "ip": "52.85.40.3",
-          "latency": 10.9,
+          "ip": "13.249.30.128",
+          "latency": 2.7,
           "fastest": true
         },
         {
-          "ip": "52.85.40.111",
-          "latency": 14.3,
+          "ip": "13.249.30.26",
+          "latency": 4.1,
+          "fastest": false
+        },
+        {
+          "ip": "13.249.30.119",
+          "latency": 2.8,
           "fastest": false
         }
       ],
@@ -732,7 +722,7 @@
       "A": [
         {
           "ip": "148.113.196.166",
-          "latency": 35.9,
+          "latency": 15.1,
           "fastest": true
         }
       ],
@@ -742,21 +732,26 @@
       "A": [
         {
           "ip": "172.67.74.146",
-          "latency": 7.2,
-          "fastest": true
-        },
-        {
-          "ip": "104.26.12.126",
-          "latency": 9.5,
+          "latency": 2.9,
           "fastest": false
         },
         {
           "ip": "104.26.13.126",
-          "latency": 10.5,
+          "latency": 2.5,
+          "fastest": true
+        },
+        {
+          "ip": "104.26.12.126",
+          "latency": 7.9,
           "fastest": false
         }
       ],
       "AAAA": [
+        {
+          "ip": "2606:4700:20::681a:c7e",
+          "latency": null,
+          "fastest": false
+        },
         {
           "ip": "2606:4700:20::ac43:4a92",
           "latency": null,
@@ -766,11 +761,6 @@
           "ip": "2606:4700:20::681a:d7e",
           "latency": null,
           "fastest": false
-        },
-        {
-          "ip": "2606:4700:20::681a:c7e",
-          "latency": null,
-          "fastest": false
         }
       ]
     },
@@ -778,13 +768,13 @@
       "A": [
         {
           "ip": "158.69.210.98",
-          "latency": 46.8,
-          "fastest": false
+          "latency": 15.2,
+          "fastest": true
         },
         {
           "ip": "158.69.209.125",
-          "latency": 37.1,
-          "fastest": true
+          "latency": 15.8,
+          "fastest": false
         }
       ],
       "AAAA": []
@@ -792,29 +782,29 @@
     "fanart.tv": {
       "A": [
         {
-          "ip": "104.26.12.126",
-          "latency": 7.1,
+          "ip": "172.67.74.146",
+          "latency": 2.6,
           "fastest": true
         },
         {
-          "ip": "172.67.74.146",
-          "latency": 9.2,
+          "ip": "104.26.13.126",
+          "latency": 2.8,
           "fastest": false
         },
         {
-          "ip": "104.26.13.126",
-          "latency": 7.3,
+          "ip": "104.26.12.126",
+          "latency": 7.7,
           "fastest": false
         }
       ],
       "AAAA": [
         {
-          "ip": "2606:4700:20::ac43:4a92",
+          "ip": "2606:4700:20::681a:c7e",
           "latency": null,
           "fastest": false
         },
         {
-          "ip": "2606:4700:20::681a:c7e",
+          "ip": "2606:4700:20::ac43:4a92",
           "latency": null,
           "fastest": false
         },
@@ -828,13 +818,13 @@
     "api.trakt.tv": {
       "A": [
         {
-          "ip": "104.20.14.80",
-          "latency": 13.5,
+          "ip": "104.20.13.80",
+          "latency": 2.7,
           "fastest": false
         },
         {
-          "ip": "104.20.13.80",
-          "latency": 9.2,
+          "ip": "104.20.14.80",
+          "latency": 2.4,
           "fastest": true
         }
       ],
@@ -854,13 +844,13 @@
     "trakt.tv": {
       "A": [
         {
-          "ip": "104.20.14.80",
-          "latency": 7.1,
+          "ip": "104.20.13.80",
+          "latency": 2.6,
           "fastest": true
         },
         {
-          "ip": "104.20.13.80",
-          "latency": 11.3,
+          "ip": "104.20.14.80",
+          "latency": 2.6,
           "fastest": false
         }
       ],
